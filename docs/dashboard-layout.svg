@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 620" font-family="system-ui,sans-serif"><title>Ko Ko AI Studio dashboard layout with sample readings</title>
+<rect x="1" y="1" width="1158" height="618" rx="10" fill="#eef2f8" stroke="#d3dce9"/>
+<text x="22" y="38" text-anchor="start" font-size="19" font-weight="700" fill="#192d49">Ko Ko AI</text>
+<text x="580" y="40" text-anchor="middle" font-size="27" font-weight="750" fill="#145dd2">LOCAL AI STUDIO</text>
+<text x="1130" y="38" text-anchor="end" font-size="14" font-weight="600" fill="#53677f">Dashboard preview</text>
+<path d="M16 58H1144" stroke="#145dd2" stroke-width="2"/>
+<text x="20" y="90" text-anchor="start" font-size="13" font-weight="700" fill="#192d49">SYSTEM MONITOR</text>
+<rect x="16" y="104" width="194" height="96" rx="10" fill="#fff" stroke="#d3dce9"/>
+<text x="30" y="132" text-anchor="start" font-size="12" font-weight="700" fill="#53677f">MODEL GPU MEMORY</text>
+<text x="30" y="165" text-anchor="start" font-size="28" font-weight="650" fill="#192d49">2.4 GB</text>
+<rect x="16" y="211" width="194" height="85" rx="10" fill="#fff" stroke="#d3dce9"/>
+<text x="30" y="239" text-anchor="start" font-size="12" font-weight="700" fill="#53677f">HOST CPU</text>
+<text x="30" y="272" text-anchor="start" font-size="18" font-weight="650" fill="#192d49">32%</text>
+<rect x="16" y="307" width="194" height="85" rx="10" fill="#fff" stroke="#d3dce9"/>
+<text x="30" y="335" text-anchor="start" font-size="12" font-weight="700" fill="#53677f">NETWORK TRAFFIC</text>
+<text x="30" y="368" text-anchor="start" font-size="18" font-weight="650" fill="#192d49">4 Mbps</text>
+<rect x="16" y="403" width="194" height="80" rx="10" fill="#fff" stroke="#d3dce9"/>
+<text x="30" y="431" text-anchor="start" font-size="12" font-weight="700" fill="#53677f">STORAGE</text>
+<text x="30" y="464" text-anchor="start" font-size="18" font-weight="650" fill="#192d49">Local model files</text>
+<rect x="16" y="494" width="194" height="85" rx="10" fill="#fff" stroke="#d3dce9"/>
+<text x="30" y="522" text-anchor="start" font-size="12" font-weight="700" fill="#53677f">LOADED IN MEMORY</text>
+<text x="30" y="555" text-anchor="start" font-size="18" font-weight="650" fill="#192d49">Llama 3.2</text>
+<rect x="222" y="73" width="695" height="525" rx="10" fill="#fff" stroke="#d3dce9"/>
+<text x="242" y="98" text-anchor="start" font-size="11" font-weight="700" fill="#192d49">CHAT MODEL</text>
+<text x="242" y="122" text-anchor="start" font-size="18" font-weight="650" fill="#192d49">Llama 3.2</text>
+<text x="894" y="113" text-anchor="end" font-size="13" font-weight="600" fill="#53677f">Offline mode   ·   Demo</text>
+<text x="243" y="158" text-anchor="start" font-size="17" font-weight="700" fill="#192d49">Live activity</text>
+<text x="892" y="158" text-anchor="end" font-size="12" font-weight="500" fill="#53677f">Sample readings</text>
+<rect x="242" y="172" width="207" height="128" rx="10" fill="#fff" stroke="#d3dce9"/>
+<text x="345" y="198" text-anchor="middle" font-size="14" font-weight="650" fill="#192d49">Host CPU</text>
+<circle cx="345" cy="249" r="34" fill="none" stroke="#e2ebe7" stroke-width="8"/><circle cx="345" cy="249" r="34" fill="none" stroke="#229785" stroke-width="8" pathLength="100" stroke-dasharray="32 100" transform="rotate(-90 345 249)"/>
+<text x="345" y="254" text-anchor="middle" font-size="14" font-weight="700" fill="#192d49">32%</text>
+<rect x="463" y="172" width="207" height="128" rx="10" fill="#fff" stroke="#d3dce9"/>
+<text x="566" y="198" text-anchor="middle" font-size="14" font-weight="650" fill="#192d49">GPU memory</text>
+<circle cx="566" cy="249" r="34" fill="none" stroke="#e2ebe7" stroke-width="8"/><circle cx="566" cy="249" r="34" fill="none" stroke="#8666bb" stroke-width="8" pathLength="100" stroke-dasharray="75 100" transform="rotate(-90 566 249)"/>
+<text x="566" y="254" text-anchor="middle" font-size="14" font-weight="700" fill="#192d49">2.4 GB</text>
+<rect x="684" y="172" width="207" height="128" rx="10" fill="#fff" stroke="#d3dce9"/>
+<text x="787" y="198" text-anchor="middle" font-size="14" font-weight="650" fill="#192d49">Network</text>
+<circle cx="787" cy="249" r="34" fill="none" stroke="#ed9657" stroke-width="8"/><circle cx="787" cy="249" r="34" fill="none" stroke="#288eaf" stroke-width="8" pathLength="100" stroke-dasharray="80 100" transform="rotate(-90 787 249)"/>
+<text x="787" y="254" text-anchor="middle" font-size="14" font-weight="700" fill="#192d49">4 Mbps</text>
+<text x="570" y="360" text-anchor="middle" font-size="30" font-weight="750" fill="#192d49">Local model workspace</text>
+<rect x="261" y="382" width="300" height="38" rx="10" fill="#f4f7fc" stroke="#d3dce9"/>
+<text x="276" y="406" text-anchor="start" font-size="14" font-weight="600" fill="#192d49">Build something</text>
+<rect x="573" y="382" width="300" height="38" rx="10" fill="#f4f7fc" stroke="#d3dce9"/>
+<text x="588" y="406" text-anchor="start" font-size="14" font-weight="600" fill="#192d49">Understand anything</text>
+<rect x="261" y="429" width="300" height="38" rx="10" fill="#f4f7fc" stroke="#d3dce9"/>
+<text x="276" y="453" text-anchor="start" font-size="14" font-weight="600" fill="#192d49">Practice English</text>
+<rect x="573" y="429" width="300" height="38" rx="10" fill="#f4f7fc" stroke="#d3dce9"/>
+<text x="588" y="453" text-anchor="start" font-size="14" font-weight="600" fill="#192d49">Find the right words</text>
+<rect x="243" y="504" width="651" height="71" rx="10" fill="#fff" stroke="#d3dce9"/>
+<text x="261" y="536" text-anchor="start" font-size="17" font-weight="450" fill="#53677f">Ask anything…</text>
+<text x="872" y="557" text-anchor="end" font-size="20" font-weight="700" fill="#145dd2">↑</text>
+<rect x="929" y="73" width="215" height="525" rx="10" fill="#f4f7fc" stroke="#d3dce9"/>
+<text x="944" y="104" text-anchor="start" font-size="13" font-weight="700" fill="#192d49">MODEL LIBRARY</text>
+<rect x="943" y="117" width="185" height="36" rx="10" fill="#fff" stroke="#d3dce9"/>
+<text x="952" y="140" text-anchor="start" font-size="13" font-weight="450" fill="#192d49">Find installed models…</text>
+<text x="948" y="183" text-anchor="start" font-size="15" font-weight="500" fill="#192d49">Llama 3.2</text>
+<rect x="943" y="209" width="185" height="39" rx="10" fill="#fff" stroke="#d3dce9"/>
+<text x="954" y="234" text-anchor="start" font-size="14" font-weight="650" fill="#145dd2">Projects</text>
+<rect x="943" y="258" width="185" height="39" rx="10" fill="#fff" stroke="#d3dce9"/>
+<text x="954" y="283" text-anchor="start" font-size="14" font-weight="650" fill="#145dd2">Research</text>
+<rect x="943" y="307" width="185" height="39" rx="10" fill="#145dd2" stroke="#d3dce9"/>
+<text x="954" y="332" text-anchor="start" font-size="14" font-weight="650" fill="white">＋ New conversation</text>
+<text x="944" y="410" text-anchor="start" font-size="12" font-weight="650" fill="#53677f">YOUR CONVERSATIONS</text>
+</svg>
