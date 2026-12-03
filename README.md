@@ -1,5 +1,7 @@
 # Ko Ko AI Studio
 
+**[Open Ko Ko AI Studio dashboard](https://thuyakoko.github.io/KO-KO-LOCAL-AI-STUDIO/)** · Preview with sample readings
+
 A local chat interface for **DeepSeek R1 (`deepseek-r1:7b`)** and **Llama 3.2 (`llama3.2:latest`)**.
 
 Includes separate Chat, Projects, and **Research Analysis Guide** workspaces. Research follows the supplied research-methodology instructions and supports the researcher's Python, R, or SPSS choice with English guidance.
