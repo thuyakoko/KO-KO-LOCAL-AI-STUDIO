@@ -1,2 +1,0 @@
-Built-in image generation tool; background-extraction edit.
-Extract ONLY the blue koala mascot from the supplied Ko Ko AI logo. Preserve its design, blue and teal colors, white muzzle, dark blue outlines, and white speech bubble with three teal dots. Remove text, checkerboard, scenery, and shadow. Actual transparent alpha background, centered square icon, small padding. No words or new elements.
