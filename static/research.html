@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f8f3">
+  <title>Research Analysis Guide · Ko Ko AI</title>
+  <link rel="stylesheet" href="/static/research.css">
+  <script defer src="/static/vendor/marked.min.js"></script>
+  <script defer src="/static/vendor/purify.min.js"></script>
+  <script defer src="/static/vendor/highlight.min.js"></script>
+  <script defer src="/static/research.js"></script>
+  <script defer src="/static/research_execution.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/"><img src="/static/images/ko-ko-koala.png" alt="" width="48" height="48"><span>Ko Ko AI<small>Intelligence Studio</small></span></a>
+    <div class="workspace-label"><span>◈</span> RESEARCH WORKSPACE</div>
+    <nav class="back-links" aria-label="Other workspaces"><a href="/">← Chat</a><a href="/projects">Projects ↗</a></nav>
+    <div class="rail-label">YOUR ANALYSIS JOURNEY</div>
+    <nav id="stages" aria-label="Research workflow stages"></nav>
+    <p class="rail-note">Choose one stage at a time. A selected stage does not mean its work has been verified.</p>
+    <div class="sidebar-bottom"><strong>Careful work. Clear evidence.</strong><p>Your choices stay yours. Review analysis decisions before using results.</p></div>
+  </aside>
+  <main>
+    <header class="topbar">
+      <div><span class="eyebrow">KO KO AI / RESEARCH</span><h1>Research Analysis Guide</h1></div>
+      <div class="model-picker"><label for="model">LOCAL MODEL</label><div><select id="model"><option value="llama3.2:latest">Llama 3.2</option><option value="deepseek-r1:7b">DeepSeek R1 · 7B</option></select><button type="button" id="refresh-models" class="icon-button" aria-label="Refresh installed models">↻</button></div><span id="model-status" role="status">Checking Ollama…</span></div>
+    </header>
+    <label class="upload-button" for="restore-checkpoint">↑ Restore checkpoint<input id="restore-checkpoint" type="file" accept=".json,application/json"></label>
+    <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+    <section id="setup" class="setup">
+      <div class="intro"><span class="pill">A thoughtful start to your research</span><h2>From a good question<br>to a transparent analysis.</h2><p>Welcome. Let’s begin with three things.<br>We’ll work through the rest, one stage at a time.</p></div>
+      <form id="setup-form" class="setup-card">
+        <p class="hint">Questions, explanations, code comments, and reports are in English.</p>
+        <div class="setup-question"><span class="question-number">01</span><div><label for="setup-code">Which analysis platform would you like to use?</label><select id="setup-code" required><option value="" selected disabled>Choose Python, R, or SPSS</option><option value="Python">Python</option><option value="R">R</option><option value="SPSS">SPSS</option></select></div></div>
+        <div class="setup-question"><span class="question-number">02</span><div><label for="setup-question">What is your research question or main objective?</label><textarea id="setup-question" required maxlength="4000" rows="3" placeholder="For example: How is study time associated with exam scores?"></textarea></div></div>
+        <div class="setup-question"><span class="question-number">03</span><div><label for="setup-dataset">Do you have an Excel, CSV, or SPSS dataset ready?</label><select id="setup-dataset"><option value="not_yet">I don’t have a dataset ready yet</option><option value="ready">I have an Excel or CSV file ready</option><option value="spss_ready">I have an SPSS dataset (conversion needed)</option><option value="unsure">I need help deciding what data to use</option></select><p class="hint">Native SPSS files cannot be inspected here. Export a CSV/XLSX copy and keep labels and missing-value definitions separately.</p></div></div>
+        <div class="setup-bottom"><p>Guided Mode is the default.<br>You can revise your choices later.</p><button class="primary" type="submit">Begin research <span>→</span></button></div>
+      </form>
+      <div class="setup-promise"><span>01 · Define</span><span>02 · Inspect</span><span>03 · Plan & review</span><span>04 · Explain & reproduce</span></div>
+    </section>
+    <section id="workspace" hidden>
+      <div class="workspace-toolbar"><div class="session-heading"><span class="eyebrow">CURRENT STUDY</span><h2 id="study-title"></h2></div><div class="toolbar-actions"><label for="guide-mode" class="sr-only">Guide detail</label><select id="guide-mode"><option value="guided">Guided Mode</option><option value="advanced">Advanced Mode</option></select><button id="download-record" type="button">↓ Checkpoint</button><button id="download-plan" type="button">↓ Plans & review</button><button id="download-transcript" type="button">↓ Conversation</button><button id="reset-session" type="button" class="quiet">New study</button></div></div>
+      <div class="work-grid">
+        <section class="guide-panel" aria-label="Research conversation">
+          <div class="stage-banner"><span id="stage-number">01</span><div><div class="eyebrow" id="stage-label"></div><h3 id="stage-title"></h3><p id="stage-purpose"></p></div></div>
+          <div id="revision-note" class="revision-note" role="status" hidden></div>
+          <div id="history-note" class="hint-banner" role="status" hidden></div>
+          <section class="card execution-panel" aria-label="Run cleaning in the app">
+            <div class="card-heading"><div><span class="eyebrow">CODE → RUN → RESULTS</span><h3>Run cleaning in the app</h3></div><button id="execution-refresh" type="button">Check runtimes</button></div>
+            <p id="execution-runtime" class="hint" role="status">Checking Python and R…</p>
+            <p id="execution-context" class="hint">Attach a CSV to generate a starter program. Your original file stays unchanged.</p>
+            <div id="execution-work" hidden>
+              <label for="cleaning-request">Describe your cleaning rules</label>
+              <textarea id="cleaning-request" rows="2" maxlength="4000" placeholder="For example: trim whitespace in group, replace NA in score with blank, then remove exact duplicate rows."></textarea>
+              <button id="cleaning-suggest" type="button">Generate cleaning code from request</button>
+              <details class="cleaning-options"><summary>Choose rules without AI</summary>
+                <p class="hint">Select columns, then choose actions. Nothing is deleted or filled by default. Rules run in the order shown.</p>
+                <fieldset id="cleaning-columns"><legend>Columns affected by column rules</legend><div id="cleaning-column-list"></div></fieldset>
+                <label><input id="clean-trim" type="checkbox"> Trim leading and trailing spaces, tabs and newlines</label>
+                <label for="clean-missing">Exact missing codes, separated by commas (optional)</label><input id="clean-missing" type="text" maxlength="500" placeholder="For example: NA, -99">
+                <label><input id="clean-drop-missing" type="checkbox"> Drop rows with a blank in any selected column</label>
+                <label><input id="clean-duplicates" type="checkbox"> Remove exact duplicate rows, comparing all columns</label>
+                <button id="cleaning-build" type="button">Generate code from selected rules</button>
+              </details>
+              <p id="execution-status" class="hint" role="status" aria-live="polite"></p>
+              <div id="execution-draft" hidden>
+                <h4>Review the plan</h4><ol id="execution-rules"></ol><p id="execution-explanation" class="hint"></p>
+                <details open><summary id="execution-code-label">Generated code · Not executed</summary><pre class="execution-code"><code id="execution-code"></code></pre></details>
+                <p class="hint">This runner executes built-in cleaning recipes. Code shown here is generated from the exact rules above; arbitrary chat code cannot run on your computer. Every run starts from the original attachment. No statistical tests are run.</p>
+                <div class="execution-actions"><button id="execution-download-code" type="button">Download code</button><button id="execution-run" type="button" class="primary">Approve & run</button></div>
+              </div>
+              <div id="execution-result" aria-live="polite"></div>
+            </div>
+          </section>
+          <div id="messages" aria-label="Research messages"></div>
+          <form id="composer"><label for="prompt" class="sr-only">Message your Research Analysis Guide</label><textarea id="prompt" rows="3" maxlength="20000" placeholder="Share the details for this stage, or ask for help…"></textarea><div class="composer-bottom"><span id="composer-hint">Guided, one stage at a time</span><button id="send" class="primary" type="submit">Send ↑</button></div></form>
+          <p class="footnote">Review cleaning rules and code before running. Completed runs show actual results below the code. Chat code and SPSS syntax are not executed automatically.</p>
+        </section>
+        <aside class="study-panel" aria-label="Study record and dataset">
+          <section class="card record-card"><div class="card-heading"><div><span class="eyebrow">YOUR RESEARCH NOTES</span><h3>Analysis record</h3></div><span id="save-status" role="status">Not saved yet</span></div><p class="hint">These entries are researcher supplied. The guide uses them for context; it does not verify or silently update them.</p><details id="preferences"><summary>Platform & study question</summary><div class="field"><label for="record-language">Explanation language</label><input id="record-language" value="English" readonly maxlength="60"></div><div class="field"><label for="record-code">Analysis platform</label><select id="record-code"><option value="R">R</option><option value="Python">Python</option><option value="SPSS">SPSS</option></select></div><div class="field"><label for="record-question">Research question</label><textarea id="record-question" maxlength="4000" rows="3"></textarea></div></details><div id="record-fields"></div><div id="approval-panel" hidden></div><button id="ask-stage" type="button" class="full-width">Help me with this stage →</button></section>
+          <section class="card dataset-card"><div class="card-heading"><div><span class="eyebrow">READ-ONLY INSPECTION</span><h3>Your dataset</h3></div><span class="tag">CSV / XLSX</span></div><p class="hint">Attach an original file to inspect its structure. No values or rows are changed.</p><label class="upload-button" for="dataset-file">＋ Choose CSV or Excel file<input id="dataset-file" type="file" accept=".csv,.xlsx"></label><p class="privacy-note">The file is read by this app server. When you send a message, its inspected summary and your record go to your configured Ollama server, which may be remote. No research question is sent to web search providers.</p><p id="dataset-status" class="hint" role="status">No dataset attached. Maximum file size: 4 MB.</p><div id="dataset-options" hidden><div class="field" id="sheet-field" hidden><label for="dataset-sheet">Workbook sheet</label><select id="dataset-sheet"></select></div><div class="header-option"><label for="header-row">Header row</label><input id="header-row" type="number" value="1" min="1" max="1000" inputmode="numeric"><button id="reinspect" type="button">Inspect</button></div><button id="remove-dataset" type="button" class="quiet">Remove attachment</button></div><div id="dataset-summary"></div></section>
+          <details class="card capabilities"><summary>What this workspace can do</summary><ul><li>Inspect CSV files and supported Excel workbooks.</li><li>Guide decisions and draft Python/R code or SPSS syntax.</li><li>Save your record and conversation in this browser, when storage is available.</li><li>Download and restore checkpoints; export conversations, proposed dictionaries, inspection findings, plans, and unexecuted scripts.</li></ul><p>Run reviewed built-in CSV cleaning in Python or R here and download the cleaned data and audit bundle. R requires Rscript on the server. Arbitrary chat code, statistical tests, charts and licensed SPSS execution are unavailable. Code is <strong>Not executed</strong> until a run succeeds.</p><p id="capability-status" class="hint">Checking file support…</p><p class="hint">Raw attachments are held for this page session only. Reattach after reloading. Browser storage is not account sync.</p></details>
+        </aside>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
