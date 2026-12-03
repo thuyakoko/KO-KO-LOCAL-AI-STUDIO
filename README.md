@@ -1,12 +1,12 @@
 # Ko Ko AI Studio
 
-**[Open Ko Ko AI Studio dashboard](https://thuyakoko.github.io/KO-KO-LOCAL-AI-STUDIO/)** · Preview with sample readings
+[![Ko Ko AI Studio interface with the system monitor, chat workspace, three activity rings, and model library](docs/dashboard-layout.svg)](https://thuyakoko.github.io/KO-KO-LOCAL-AI-STUDIO/)
+
+**[Open the dashboard preview](https://thuyakoko.github.io/KO-KO-LOCAL-AI-STUDIO/)** · Sample readings
 
 A local chat interface for **DeepSeek R1 (`deepseek-r1:7b`)** and **Llama 3.2 (`llama3.2:latest`)**.
 
 Includes separate Chat, Projects, and **Research Analysis Guide** workspaces. Research follows the supplied research-methodology instructions and supports the researcher's Python, R, or SPSS choice with English guidance.
-
-![Dashboard illustration with three parallel activity rings](docs/activity.svg)
 
 The dashboard samples CPU load, model GPU memory and network traffic every four seconds. For a full layout preview, open `docs/dashboard.html` after downloading the project. The preview uses sample readings. Run the app for live measurements and chat.
 
